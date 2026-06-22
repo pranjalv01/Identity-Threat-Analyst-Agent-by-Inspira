@@ -1,10 +1,10 @@
 # Identity-Threat-Analyst-Agent-by-Inspira
 
-Building a custom Microsoft Security Copilot agent to perform evidence-driven identity threat investigations for Microsoft Entra ID, Microsoft Defender for Identity, and Microsoft Sentinel.
+Building a custom Microsoft Security Copilot agent to perform evidence-driven identity threat investigations for Microsoft Entra ID.
 
 # Description
 
-The Identity Threat Analyst Agent is a deterministic, read-only Microsoft Security Copilot custom agent designed to investigate identity compromise scenarios across Microsoft Entra ID, Microsoft Defender for Identity, and Microsoft Sentinel.
+The Identity Threat Analyst Agent is a deterministic, read-only Microsoft Security Copilot custom agent designed to investigate identity compromise scenarios across Microsoft Entra ID.
 
 The agent analyzes risky users, sign-in activities, MFA events, Conditional Access policies, privilege exposure, token abuse, and identity-related alerts to determine whether an account has been compromised and assess associated risks.
 
@@ -25,22 +25,17 @@ The agent behaves like an experienced identity security analyst by applying evid
 - An active Microsoft Security Copilot environment.
 - Access to Microsoft Security Store / Security Copilot custom agents.
 - Microsoft Entra ID access.
-- Microsoft Defender for Identity access.
-- Microsoft Sentinel workspace (recommended).
 
 ## Required Security Copilot Skillsets
 
 - Generic
 - Fusion
-- Sentinel
 - M365
 - Entra ID
 
 ## Permissions
 
 - Read permissions to Microsoft Entra ID resources.
-- Read permissions to Microsoft Defender for Identity.
-- Read permissions to Microsoft Sentinel resources.
 - Appropriate Security Copilot workspace permissions.
 
 # Setup Guide
@@ -75,7 +70,6 @@ Ensure the following skillsets are enabled:
 
 - Generic
 - Fusion
-- Sentinel
 - M365
 - Entra ID
 
@@ -93,8 +87,6 @@ Provide one of the following inputs:
 
 - User Principal Name (UPN)
 - User Object ID
-- Microsoft Sentinel Incident ID
-- Identity-related alert
 
 The agent automatically:
 
@@ -121,9 +113,7 @@ The agent can be integrated into:
 
 - User Principal Name (UPN)
 - User Object ID
-- Microsoft Sentinel Incident ID
-- Defender for Identity alert
-- Identity investigation request
+
 
 # Investigation Workflow
 
